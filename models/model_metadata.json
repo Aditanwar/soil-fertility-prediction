@@ -1,0 +1,29 @@
+{
+  "model_type": "XGBoost",
+  "best_params": {
+    "learning_rate": 0.01,
+    "max_depth": 6,
+    "n_estimators": 200,
+    "subsample": 1.0
+  },
+  "cv_score": 0.9974999999999999,
+  "test_accuracy": 0.995,
+  "feature_names": [
+    "N",
+    "P",
+    "K",
+    "pH",
+    "temperature",
+    "humidity",
+    "rainfall",
+    "crop_barley",
+    "crop_cotton",
+    "crop_maize",
+    "crop_millet",
+    "crop_rice",
+    "crop_sugarcane",
+    "crop_wheat"
+  ],
+  "training_date": "2025-08-13T02:16:29.982261",
+  "model_path": "models/best_model.pkl"
+}

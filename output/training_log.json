@@ -1,0 +1,65 @@
+{
+  "training_log": [
+    {
+      "timestamp": "2025-08-13T02:02:43.000729",
+      "level": "INFO",
+      "message": "Training pipeline started"
+    },
+    {
+      "timestamp": "2025-08-13T02:02:43.000729",
+      "level": "INFO",
+      "message": "Dataset shape: [1000, 9]"
+    },
+    {
+      "timestamp": "2025-08-13T02:02:43.000729",
+      "level": "INFO",
+      "message": "Features: 14"
+    },
+    {
+      "timestamp": "2025-08-13T02:02:43.000729",
+      "level": "INFO",
+      "message": "RandomForest - CV Score: 0.9638"
+    },
+    {
+      "timestamp": "2025-08-13T02:02:43.000729",
+      "level": "INFO",
+      "message": "RandomForest - Test Accuracy: 0.9650"
+    },
+    {
+      "timestamp": "2025-08-13T02:02:43.000729",
+      "level": "INFO",
+      "message": "SVM - CV Score: 0.8987"
+    },
+    {
+      "timestamp": "2025-08-13T02:02:43.000729",
+      "level": "INFO",
+      "message": "SVM - Test Accuracy: 0.8550"
+    },
+    {
+      "timestamp": "2025-08-13T02:02:43.000729",
+      "level": "INFO",
+      "message": "XGBoost - CV Score: 0.9975"
+    },
+    {
+      "timestamp": "2025-08-13T02:02:43.000729",
+      "level": "INFO",
+      "message": "XGBoost - Test Accuracy: 0.9950"
+    },
+    {
+      "timestamp": "2025-08-13T02:02:43.000729",
+      "level": "SUCCESS",
+      "message": "Best model: XGBoost"
+    },
+    {
+      "timestamp": "2025-08-13T02:02:43.000729",
+      "level": "SUCCESS",
+      "message": "Best accuracy: 0.9950"
+    },
+    {
+      "timestamp": "2025-08-13T02:02:43.000729",
+      "level": "SUCCESS",
+      "message": "Target accuracy (>80%) achieved!"
+    }
+  ],
+  "log_generated": "2025-08-13T02:02:43.001806"
+}

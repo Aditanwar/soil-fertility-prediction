@@ -1,0 +1,10 @@
+{
+  "total_predictions": 50,
+  "prediction_distribution": {
+    "Low": "28",
+    "Medium": "22"
+  },
+  "average_confidence": 0.8858320116996765,
+  "model_used": "XGBoost",
+  "prediction_date": "2025-08-13T02:17:12.740455"
+}

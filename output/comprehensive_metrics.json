@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "student_name": "Aditya",
+    "student_id": "22BCE10331",
+    "course": "CDS3005 - Foundations of Data Science",
+    "semester": "Fall 2025-26",
+    "execution_timestamp": "2025-08-13T03:25:29.018733"
+  },
+  "best_model": {
+    "algorithm": "SVM",
+    "validation_accuracy": 0.921875,
+    "target_achieved": true,
+    "requirement_status": "EXCEEDED"
+  },
+  "detailed_performance": {
+    "High": {
+      "precision": 0.8,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.7272727272727273,
+      "support": 6.0
+    },
+    "Low": {
+      "precision": 0.7,
+      "recall": 0.6363636363636364,
+      "f1-score": 0.6666666666666666,
+      "support": 11.0
+    },
+    "Medium": {
+      "precision": 0.9469026548672567,
+      "recall": 0.963963963963964,
+      "f1-score": 0.9553571428571429,
+      "support": 111.0
+    },
+    "accuracy": 0.921875,
+    "macro avg": {
+      "precision": 0.8156342182890856,
+      "recall": 0.7556647556647557,
+      "f1-score": 0.7830988455988456,
+      "support": 128.0
+    },
+    "weighted avg": {
+      "precision": 0.9187983960176992,
+      "recall": 0.921875,
+      "f1-score": 0.9198563480790043,
+      "support": 128.0
+    }
+  },
+  "model_comparison": {
+    "RandomForest": {
+      "validation_accuracy": 0.8984375,
+      "cv_mean": 0.9015625,
+      "cv_std": 0.017539019000502847,
+      "training_time": 8.527538299560547,
+      "best_params": {
+        "max_depth": 10,
+        "min_samples_split": 2,
+        "n_estimators": 150
+      }
+    },
+    "SVM": {
+      "validation_accuracy": 0.921875,
+      "cv_mean": 0.934375,
+      "cv_std": 0.018221724671391562,
+      "training_time": 0.8647537231445312,
+      "best_params": {
+        "C": 10,
+        "gamma": "scale",
+        "kernel": "rbf"
+      }
+    }
+  },
+  "feature_analysis": {
+    "feature_importance": {},
+    "most_important_features": []
+  }
+}

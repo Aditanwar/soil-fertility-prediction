@@ -1,0 +1,156 @@
+{
+  "project_info": {
+    "project_name": "Soil Fertility Prediction",
+    "course": "CDS3005 - Foundations of Data Science",
+    "target_accuracy": 0.8,
+    "generation_date": "2025-08-13T02:02:42.981718",
+    "student_info": "StudentID_FirstName"
+  },
+  "model_performance": {
+    "best_model": "XGBoost",
+    "test_accuracy": 0.995,
+    "cv_score": 0.9974999999999999,
+    "target_achieved": true,
+    "performance_rating": "Excellent",
+    "best_hyperparameters": {
+      "learning_rate": 0.01,
+      "max_depth": 6,
+      "n_estimators": 200,
+      "subsample": 1.0
+    }
+  },
+  "all_models_comparison": {
+    "RandomForest": {
+      "test_accuracy": 0.965,
+      "cv_score": 0.9637500000000001,
+      "precision": 0.9675520833333334,
+      "recall": 0.965,
+      "f1_score": 0.958456279809221
+    },
+    "SVM": {
+      "test_accuracy": 0.855,
+      "cv_score": 0.8987499999999999,
+      "precision": 0.8532444734087318,
+      "recall": 0.855,
+      "f1_score": 0.8537689809974787
+    },
+    "XGBoost": {
+      "test_accuracy": 0.995,
+      "cv_score": 0.9974999999999999,
+      "precision": 0.9950555555555556,
+      "recall": 0.995,
+      "f1_score": 0.994905270828273
+    }
+  },
+  "data_info": {
+    "training_data_shape": [
+      1000,
+      9
+    ],
+    "features_used": [
+      "N",
+      "P",
+      "K",
+      "pH",
+      "temperature",
+      "humidity",
+      "rainfall",
+      "crop_barley",
+      "crop_cotton",
+      "crop_maize",
+      "crop_millet",
+      "crop_rice",
+      "crop_sugarcane",
+      "crop_wheat"
+    ],
+    "total_features": 14,
+    "feature_types": {
+      "soil_nutrients": [
+        "N",
+        "P",
+        "K"
+      ],
+      "soil_properties": [
+        "pH"
+      ],
+      "environmental_factors": [
+        "temperature",
+        "humidity",
+        "rainfall"
+      ],
+      "crop_features": [
+        "crop_barley",
+        "crop_cotton",
+        "crop_maize",
+        "crop_millet",
+        "crop_rice",
+        "crop_sugarcane",
+        "crop_wheat"
+      ],
+      "total_numerical": 7,
+      "total_categorical": 7
+    }
+  },
+  "prediction_performance": {
+    "total_predictions_made": 50,
+    "average_confidence": 0.8858320116996765,
+    "prediction_distribution": {
+      "Low": "28",
+      "Medium": "22"
+    },
+    "predictions_date": "2025-08-13T01:25:46.354911"
+  },
+  "project_status": {
+    "completion_percentage": 100.0,
+    "completed_tasks": 6,
+    "total_tasks": 6,
+    "task_status": {
+      "Training script": {
+        "completed": true,
+        "file_path": "src/train.py"
+      },
+      "Prediction script": {
+        "completed": true,
+        "file_path": "src/predict.py"
+      },
+      "Model utilities": {
+        "completed": true,
+        "file_path": "src/model_utils.py"
+      },
+      "Trained model": {
+        "completed": true,
+        "file_path": "models/best_model.pkl"
+      },
+      "Training results": {
+        "completed": true,
+        "file_path": "output/training_results.json"
+      },
+      "Dependencies": {
+        "completed": true,
+        "file_path": "requirements.txt"
+      }
+    },
+    "ready_for_submission": true
+  },
+  "technical_specs": {
+    "algorithms_tested": [
+      "RandomForest",
+      "SVM",
+      "XGBoost"
+    ],
+    "cross_validation": "5-fold",
+    "hyperparameter_tuning": "GridSearchCV",
+    "preprocessing": [
+      "StandardScaler",
+      "OneHotEncoder",
+      "LabelEncoder"
+    ],
+    "evaluation_metrics": [
+      "Accuracy",
+      "Precision",
+      "Recall",
+      "F1-Score",
+      "Confusion Matrix"
+    ]
+  }
+}

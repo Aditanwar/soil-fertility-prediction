@@ -1,0 +1,41 @@
+2025-08-13 02:44:03,861 - INFO - Starting Soil Fertility Prediction Pipeline
+2025-08-13 02:44:04,981 - ERROR - Missing packages: ['scikit-learn']
+2025-08-13 02:44:04,981 - ERROR - Please install missing packages with: pip install -r requirements.txt
+2025-08-13 03:21:22,863 - INFO - Starting Soil Fertility Prediction Pipeline
+2025-08-13 03:21:24,687 - ERROR - Missing packages: ['scikit-learn']
+2025-08-13 03:21:24,688 - ERROR - Please install missing packages with: pip install -r requirements.txt
+2025-08-13 03:25:18,648 - INFO - Starting Soil Fertility Prediction Pipeline
+2025-08-13 03:25:18,648 - INFO - [OK] pandas - Available
+2025-08-13 03:25:18,649 - INFO - [OK] numpy - Available
+2025-08-13 03:25:18,649 - INFO - [OK] scikit-learn - Available
+2025-08-13 03:25:18,768 - INFO - [OK] matplotlib - Available
+2025-08-13 03:25:19,551 - INFO - [OK] seaborn - Available
+2025-08-13 03:25:19,574 - INFO - [OK] xgboost - Available
+2025-08-13 03:25:19,575 - INFO - [OK] joblib - Available
+2025-08-13 03:25:19,575 - INFO - [SUCCESS] All dependencies verified successfully
+2025-08-13 03:25:19,576 - INFO - [SUCCESS] Generated requirements.txt
+2025-08-13 03:25:19,576 - INFO - Generating synthetic soil fertility dataset...
+2025-08-13 03:25:19,607 - INFO - [SUCCESS] Generated 640 training samples
+2025-08-13 03:25:19,607 - INFO - [SUCCESS] Generated 160 test samples
+2025-08-13 03:25:19,608 - INFO - [SUCCESS] Fertility distribution: {'Medium': 692, 'Low': 71, 'High': 37}
+2025-08-13 03:25:19,608 - INFO - Performing data preprocessing...
+2025-08-13 03:25:19,612 - INFO - [SUCCESS] Data preprocessing completed
+2025-08-13 03:25:19,613 - INFO - [SUCCESS] Feature scaling applied to 7 features
+2025-08-13 03:25:19,613 - INFO - [SUCCESS] Target classes: ['High', 'Low', 'Medium']
+2025-08-13 03:25:19,613 - INFO - Training multiple ML models...
+2025-08-13 03:25:19,615 - INFO - Training RandomForest...
+2025-08-13 03:25:28,143 - INFO - [SUCCESS] RandomForest - Validation Accuracy: 0.8984
+2025-08-13 03:25:28,143 - INFO - [SUCCESS] RandomForest - CV Score: 0.9016 ± 0.0175
+2025-08-13 03:25:28,143 - INFO - [SUCCESS] RandomForest - Training Time: 8.53s
+2025-08-13 03:25:28,143 - INFO - Training SVM...
+2025-08-13 03:25:29,009 - INFO - [SUCCESS] SVM - Validation Accuracy: 0.9219
+2025-08-13 03:25:29,009 - INFO - [SUCCESS] SVM - CV Score: 0.9344 ± 0.0182
+2025-08-13 03:25:29,009 - INFO - [SUCCESS] SVM - Training Time: 0.86s
+2025-08-13 03:25:29,010 - INFO - [WINNER] Best Model: SVM (Accuracy: 0.9219)
+2025-08-13 03:25:29,018 - INFO - Generating comprehensive performance metrics...
+2025-08-13 03:25:29,019 - INFO - Generating predictions on test dataset...
+2025-08-13 03:25:29,054 - INFO - [SUCCESS] Generated predictions for 160 samples
+2025-08-13 03:25:29,054 - INFO - [SUCCESS] Prediction distribution: {'Medium': 138, 'Low': 14, 'High': 8}
+2025-08-13 03:25:29,055 - INFO - Finalizing project structure...
+2025-08-13 03:25:29,056 - INFO - [SUCCESS] Project finalization completed
+2025-08-13 03:25:29,056 - INFO - Pipeline execution completed successfully!

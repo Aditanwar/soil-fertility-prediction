@@ -1,0 +1,27 @@
+
+SOIL FERTILITY PREDICTION - EXECUTION SUMMARY
+============================================================
+
+PROJECT INFORMATION:
+   Student: Aditya
+   ID: 22BCE10331
+   Course: CDS3005 - Foundations of Data Science
+   Execution: 2025-08-13T03:25:29.018733
+
+PERFORMANCE RESULTS:
+   Best Model: SVM
+   Accuracy: 0.9219 (92.19%)
+   Target (>80%): ACHIEVED
+   Status: EXCEEDED
+
+DETAILED METRICS:
+   Precision: 0.8156
+   Recall: 0.7557
+   F1-Score: 0.7831
+
+MODEL COMPARISON:
+   RandomForest: 0.8984 (CV: 0.9016±0.0175)
+   SVM: 0.9219 (CV: 0.9344±0.0182)
+
+============================================================
+PIPELINE EXECUTION COMPLETED SUCCESSFULLY!
